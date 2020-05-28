@@ -2,6 +2,8 @@ blog文章存根.
 
 # 2020年
 
+[纪念我的ubuntu](in-memory-of-my-ubuntu)
+
 [Golang代码片段整理](go-code-snippet)
 
 [聊聊架构](chat-architecture)
