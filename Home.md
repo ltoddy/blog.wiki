@@ -2,6 +2,10 @@ blog文章存根.
 
 # 2020年
 
+[互联网行业的一些名词(主要为广告业务)](internet-industry-nouns)
+
+[聊聊对接第三广告gap问题](advertisement-gap)
+
 [纪念我的ubuntu](in-memory-of-my-ubuntu)
 
 [Golang代码片段整理](go-code-snippet)
