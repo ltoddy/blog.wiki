@@ -8,5 +8,14 @@
 - CPR: cost per resonse
 - CPP: cost per purchase
 - Adsens: GoogleAdSense 一种获取收入的快速简便的方法，适合于各种规模的网站
+- CPT: cost per time, 按时常计费，即按照占据广告的时常计费，在高价值的广告位上常见
+- CPD: cost per download, 按下载量计费，即按用户完成APP下载计费
+- CPI: cost per install, 按安装量计费,即按照用户激活APP计费
+- CPS: cost per sales, 按销售量计费,即按完成订单的用户数量结算,以电商类为主
+- PD: preferred deals, 优先交易
+- PA: private auction, 私有竞价
+- OA: open auction, 公开竞价
+- PDB: programmatic direct buying, 程序化直接交易
+- DSP: demand-side platform
 
 
