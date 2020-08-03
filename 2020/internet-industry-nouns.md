@@ -16,6 +16,7 @@
 - PA: private auction, 私有竞价
 - OA: open auction, 公开竞价
 - PDB: programmatic direct buying, 程序化直接交易
-- DSP: demand-side platform
-
+- DSP: demand-side platform, 需求方平台
+- Ad Exchange: 广告交易平台
+- SSP: sell-side platform, 供应方平台
 

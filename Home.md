@@ -4,11 +4,11 @@ blog文章存根.
 
 [在mac上写汇编 part 1](assembly-for-mac-part-1)
 
-[进程调度](sheduling-policy)
+[进程调度](sheduling-policy) `WIP`
 
 [互联网行业的一些名词(主要为广告业务)](internet-industry-nouns)
 
-[聊聊对接第三广告gap问题](advertisement-gap)
+[聊聊对接第三广告gap问题](advertisement-gap) `WIP`
 
 [纪念我的ubuntu](in-memory-of-my-ubuntu)
 
