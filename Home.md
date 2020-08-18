@@ -2,6 +2,8 @@ blog文章存根.
 
 # 2020年
 
+[在mac上写汇编 part 2](assembly-for-mac-part-2)
+
 [在mac上写汇编 part 1](assembly-for-mac-part-1)
 
 [进程调度](sheduling-policy) `WIP`

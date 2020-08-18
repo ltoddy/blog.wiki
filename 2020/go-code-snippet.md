@@ -50,3 +50,28 @@ var usersInfo map[UserId]User
 这样写。
 
 那么，当鼠标放到变量`usersInfo`上的时候，IDE会提示类型，那么一目了然就明白它的含义了。
+
+### 4. channel的使用
+
+```go
+func Producer() <-chan interface{} {
+	results := make(chan interface{})
+
+	go func() {
+		defer close(results)
+		//	do something
+	}()
+
+	return results
+}
+
+func Consumer(results <-chan interface{}) {
+	for {
+		select {
+		case result := <-results:
+			// do something with `result`
+		}
+	}
+}
+```
+
