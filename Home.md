@@ -2,6 +2,8 @@ blog文章存根.
 
 # 2020年
 
+[利用Python的requests库登陆login.taobao.com以及其他子业务系统](login-taobao)
+
 [在mac上写汇编 part 2](assembly-for-mac-part-2)
 
 [在mac上写汇编 part 1](assembly-for-mac-part-1)
